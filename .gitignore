@@ -1,0 +1,10 @@
+# Ignore large or generated files
+outputs/
+models/
+
+# Optionally ignore raw data and intermediate artifacts
+data/**
+!data/README*
+!data/*.md
+!data/*.txt
+!data/raw/MathVerse/README.md
